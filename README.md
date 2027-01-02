@@ -1,38 +1,51 @@
-<p align="center">
-  <img src="assets/terminal.svg" width="100%" alt="Gowtham — Think out of the box. CSE and AI/ML student at SRMIST. Python, JavaScript, TypeScript, Java, SQL, React, Next.js, FastAPI and Node.js.">
-</p>
+<picture>
+  <source media="(max-width: 680px)" srcset="./assets/landscape-mobile.svg">
+  <img width="100%" src="./assets/landscape.svg" alt="Gowtham, software developer. From Anantapur to Chennai. A skyline drawn from my GitHub contributions.">
+</picture>
 
 <p align="center">
-  <a href="https://gowthamrdyy.vercel.app/">Portfolio ↗</a> &nbsp; · &nbsp;
-  <a href="https://www.linkedin.com/in/gowthamrdyy/">LinkedIn ↗</a> &nbsp; · &nbsp;
-  <a href="mailto:iamgowthamsree@gmail.com">Say hello ↗</a>
+  <a href="https://gowthamrdyy.me/"><b>Portfolio ↗</b></a> &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/gowthamrdyy/"><b>LinkedIn ↗</b></a> &nbsp; · &nbsp;
+  <a href="mailto:iamgowthamsree@gmail.com"><b>Email me ↗</b></a>
 </p>
 
-<p align="center">
-  <img src="assets/dashboard.svg" width="100%" alt="Gowtham's public GitHub activity: contributions, repositories, stars, followers, monthly and daily activity, primary repository languages and streaks. Dates shown in the card.">
-</p>
+నమస్కారం! I’m **Gowtham Reddy**. I study computer science at **SRMIST**, specialising in AI and machine learning. I split my time between two editors. One has a debugger. The other has a timeline.
 
-<p align="center">
-  <img src="assets/landscape.svg" width="100%" alt="An isometric landscape of Gowtham's actual daily GitHub contributions. Each block represents one day; taller blocks mean more activity.">
-</p>
+<picture>
+  <source media="(max-width: 680px)" srcset="./assets/dashboard-mobile.svg">
+  <img width="100%" src="./assets/dashboard.svg" alt="A replay of my last 30 days on GitHub. Each bar represents a day. The contribution totals and streaks are listed below.">
+</picture>
 
-<table>
-<tr>
-<td width="32%"><img src="assets/gowtham.png" width="300" alt="Gowtham outdoors"></td>
-<td>
-<h3>A little beyond the graph.</h3>
-<p>I'm Gowtham, a Computer Science &amp; AI/ML student at SRMIST. I enjoy building useful tools, exploring how things work, and sharing what I learn.</p>
-<p><b>Build. Learn. Repeat.</b></p>
-<p>Previously: Frontend Developer at CodeAlpha.<br>Also into: open source, AI experiments, and making videos.</p>
-</td>
-</tr>
-</table>
+<!-- activity:start -->
+<details>
+<summary><b>Which weekday has the most contributions?</b></summary>
 
-<p align="center">
-<b>A few things I've built</b><br><br>
-<a href="https://github.com/gowthamrdyy/SreeBase">SreeBase · a database from scratch</a><br>
-<a href="https://github.com/gowthamrdyy/InfinityDrive">InfinityDrive · your cloud accounts together</a><br>
-<a href="https://shortlistdd.vercel.app/">Shortlistd Pro · a simpler job search</a>
-</p>
+**Thursdays** accounted for **252** contributions. My busiest day was **25 May 2026** with **89**.
 
-<p align="center"><sub>Think out of the box. Then build what you find.</sub></p>
+| 28 Dec 2025 – 2 Jan 2027 | Count |
+| :--- | ---: |
+| Contributions | 1,222 |
+| Active days | 218 |
+| Current streak | 10 days |
+| Longest streak in this period | 68 days |
+| Contributions in the last 30 days | 135 |
+
+My public profile shows **60 repos**, **40 followers** and **102 stars** on my own non-fork repos.
+
+**Primary language by public repo** (excluding forks and repos without a detected language)
+
+**TypeScript** 9 · **Java** 6 · **JavaScript** 5 · **Python** 4 · **HTML** 3 · **CSS** 2
+
+</details>
+<!-- activity:end -->
+
+<details>
+<summary><b>How does the skyline work?</b></summary>
+
+Each week adds a point to seven lines, one for each day of the week. I scale the counts logarithmically, smooth the lines and draw the contours between them. The taller peaks come from busier weeks.
+
+The replay below the intro shows the daily counts. With reduced motion enabled, it holds on the busiest day. A daily GitHub Action redraws both views from my public profile.
+
+[Drawing code](./scripts/generate.py) · [Daily counts](./data-summary.json) · [Refresh history](https://github.com/gowthamrdyy/gowthamrdyy/actions/workflows/profile-visuals.yml)
+
+</details>
